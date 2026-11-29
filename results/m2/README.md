@@ -32,14 +32,14 @@ Log: [`logs/kit_w3_1gb.log`](logs/kit_w3_1gb.log)
 
 ## Sanity check with Hadoop TeraSort (before the kit)
 
-`scripts/run_tera.sh`, same cluster. HSph@SF here is computed by us with the TPCx-HS formula.
+`scripts/run_tera.sh`, same cluster. TeraSort does not report a score, so HSph@SF here is computed by us with the TPCx-HS formula (truncated to four decimals like the kit). Total is the sum of the three phases and leaves out the kit's data checks, so these values are not directly comparable to the kit results above.
 
-| Data | Run | Gen (s) | Sort (s) | Validate (s) | Total (s) | Checksum |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 GB | 1 | 94.7 | 137.9 | 55.3 | 287.9 | 4c49607ac53602 |
-| 1 GB | 2 | 82.4 | 126.3 | 66.9 | 275.6 | 4c49607ac53602 |
-| 10 GB | 1 | 175.2 | 552.6 | 89.9 | 817.7 | 2fafbaf537afd49 |
-| 10 GB | 2 | 170.9 | 2129.6 | stopped | | |
+| Data | Run | Gen (s) | Sort (s) | Validate (s) | Total (s) | HSph@SF | Checksum |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 GB | 1 | 94.7 | 137.9 | 55.3 | 287.9 | 0.0125 | 4c49607ac53602 |
+| 1 GB | 2 | 82.4 | 126.3 | 66.9 | 275.6 | 0.0130 | 4c49607ac53602 |
+| 10 GB | 1 | 175.2 | 552.6 | 89.9 | 817.7 | 0.0440 | 2fafbaf537afd49 |
+| 10 GB | 2 | 170.9 | 2129.6 | stopped | | | |
 
 The second 10 GB run sorted almost four times slower than the first with the same configuration, and we stopped it. We attribute this to the I/O limits of small (100 GB) standard persistent disks; Milestone 3 uses 350 GB disks and its runs stayed within about 5% of each other.
 
