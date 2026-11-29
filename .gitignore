@@ -1,0 +1,11 @@
+# The TPCx-HS kit is distributed by the TPC under its EULA and must not be committed.
+tpcxhs-kit/
+TPCx-HS_Kit*/
+TPCx-HS-Runtime-Suite/
+TPCx-HS-SRC/
+*.jar
+*.zip
+
+# Local scratch
+__pycache__/
+.DS_Store
