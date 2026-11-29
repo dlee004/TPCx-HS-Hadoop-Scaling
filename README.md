@@ -153,7 +153,7 @@ The compute jar (`TPCx-HS-master_MR2.jar`) and the scoring logic were not modifi
 
 ## Team
 
-Team 11, Big Data course (Yonsei University, Fall 2026): James Zhen Wu, June Young Kong, Jiwan Mun, Junhyeok Yang, Donguk Lee, Jiwon Lee.
+Team 11, CAS4121.01-00 Big Data course (Yonsei University, Fall 2026): June Young Kong, Jiwan Mun, Junhyeok Yang, Donguk Lee, Jiwon Lee.
 
 ## License
 
