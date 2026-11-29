@@ -1,0 +1,835 @@
+
+Running 1GB test
+HSsize is 10000000
+All Output will be logged to file ./TPCx-HS-result-1GB.log
+
+CLUSH NOT INSTALLED for cluster audit report
+To install clush follow USER_GUIDE.txt
+===================================
+Deleting Previous Data - Start - Sat Nov 28 06:04:13 UTC 2026
+Deleting Previous Data - End - Sat Nov 28 06:05:24 UTC 2026
+===================================
+
+
+===================================
+ Running BigData TPCx-HS Benchmark Suite (MapReduce) - Run 1 - Epoch 1795845924 
+ TPCx-HS Version 2.0.3 
+===================================
+
+Starting HSGen Run 1 (output being written to ./logs/HSgen-time-run1.txt)
+
+2026-11-28 06:05:30,918 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at tpcxhs-cluster-m.asia-northeast3-c.c.tpcx-hs-team11.internal./10.178.0.9:8032
+2026-11-28 06:05:31,216 INFO client.AHSProxy: Connecting to Application History server at tpcxhs-cluster-m.asia-northeast3-c.c.tpcx-hs-team11.internal./10.178.0.9:10200
+2026-11-28 06:05:31,467 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/tpcx-user/.staging/job_1795838434229_0025
+2026-11-28 06:05:32,160 INFO HSSort: Generating 10000000 using 24
+2026-11-28 06:05:32,267 INFO mapreduce.JobSubmitter: number of splits:24
+2026-11-28 06:05:32,376 INFO Configuration.deprecation: mapred.reduce.tasks is deprecated. Instead, use mapreduce.job.reduces
+2026-11-28 06:05:32,377 INFO Configuration.deprecation: mapred.map.tasks is deprecated. Instead, use mapreduce.job.maps
+2026-11-28 06:05:32,635 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1795838434229_0025
+2026-11-28 06:05:32,635 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-11-28 06:05:32,931 INFO conf.Configuration: resource-types.xml not found
+2026-11-28 06:05:32,932 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-11-28 06:05:33,039 INFO impl.YarnClientImpl: Submitted application application_1795838434229_0025
+2026-11-28 06:05:33,090 INFO mapreduce.Job: The url to track the job: http://tpcxhs-cluster-m.asia-northeast3-c.c.tpcx-hs-team11.internal.:8088/proxy/application_1795838434229_0025/
+2026-11-28 06:05:33,090 INFO mapreduce.Job: Running job: job_1795838434229_0025
+2026-11-28 06:05:49,323 INFO mapreduce.Job: Job job_1795838434229_0025 running in uber mode : false
+2026-11-28 06:05:49,325 INFO mapreduce.Job:  map 0% reduce 0%
+2026-11-28 06:06:00,507 INFO mapreduce.Job:  map 4% reduce 0%
+2026-11-28 06:06:09,619 INFO mapreduce.Job:  map 8% reduce 0%
+2026-11-28 06:06:10,631 INFO mapreduce.Job:  map 21% reduce 0%
+2026-11-28 06:06:11,639 INFO mapreduce.Job:  map 33% reduce 0%
+2026-11-28 06:06:12,647 INFO mapreduce.Job:  map 38% reduce 0%
+2026-11-28 06:06:13,654 INFO mapreduce.Job:  map 42% reduce 0%
+2026-11-28 06:06:21,714 INFO mapreduce.Job:  map 46% reduce 0%
+2026-11-28 06:06:26,761 INFO mapreduce.Job:  map 50% reduce 0%
+2026-11-28 06:06:27,770 INFO mapreduce.Job:  map 54% reduce 0%
+2026-11-28 06:06:28,784 INFO mapreduce.Job:  map 67% reduce 0%
+2026-11-28 06:06:29,793 INFO mapreduce.Job:  map 71% reduce 0%
+2026-11-28 06:06:31,813 INFO mapreduce.Job:  map 79% reduce 0%
+2026-11-28 06:06:32,822 INFO mapreduce.Job:  map 83% reduce 0%
+2026-11-28 06:06:37,855 INFO mapreduce.Job:  map 92% reduce 0%
+2026-11-28 06:06:45,912 INFO mapreduce.Job:  map 96% reduce 0%
+2026-11-28 06:06:46,920 INFO mapreduce.Job:  map 100% reduce 0%
+2026-11-28 06:06:47,939 INFO mapreduce.Job: Job job_1795838434229_0025 completed successfully
+2026-11-28 06:06:48,083 INFO mapreduce.Job: Counters: 35
+	File System Counters
+		FILE: Number of bytes read=0
+		FILE: Number of bytes written=6903446
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=1125
+		HDFS: Number of bytes written=1000000000
+		HDFS: Number of read operations=144
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=72
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Killed map tasks=1
+		Launched map tasks=24
+		Other local map tasks=24
+		Total time spent by all maps in occupied slots (ms)=1239771025
+		Total time spent by all reduces in occupied slots (ms)=0
+		Total time spent by all map tasks (ms)=378325
+		Total vcore-milliseconds taken by all map tasks=378325
+		Total megabyte-milliseconds taken by all map tasks=1239771025
+	Map-Reduce Framework
+		Map input records=10000000
+		Map output records=10000000
+		Input split bytes=1125
+		Spilled Records=0
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=3170
+		CPU time spent (ms)=73610
+		Physical memory (bytes) snapshot=9274941440
+		Virtual memory (bytes) snapshot=113145655296
+		Total committed heap usage (bytes)=6847201280
+		Peak Map Physical memory (bytes)=423874560
+		Peak Map Virtual memory (bytes)=4721930240
+	HSGen$Counters
+		CHECKSUM=21472776955442690
+	File Input Format Counters 
+		Bytes Read=0
+	File Output Format Counters 
+		Bytes Written=1000000000
+
+real	1m23.566s
+user	0m13.553s
+sys	0m1.027s
+
+
+======== HSgen Result SUCCESS ========
+======== Time taken by HSGen = 1m23.566s====
+
+
+
+Listing HSGen output 
+
+-rw-r--r--   3 tpcx-user tpcx-user          0 2026-11-28 06:06 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/_SUCCESS
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:06 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00000
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:06 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00001
+-rw-r--r--   3 tpcx-user tpcx-user   41666600 2026-11-28 06:05 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00002
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:06 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00003
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:06 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00004
+-rw-r--r--   3 tpcx-user tpcx-user   41666600 2026-11-28 06:06 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00005
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:06 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00006
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:06 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00007
+-rw-r--r--   3 tpcx-user tpcx-user   41666600 2026-11-28 06:06 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00008
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:06 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00009
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:06 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00010
+-rw-r--r--   3 tpcx-user tpcx-user   41666600 2026-11-28 06:06 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00011
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:06 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00012
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:06 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00013
+-rw-r--r--   3 tpcx-user tpcx-user   41666600 2026-11-28 06:06 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00014
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:06 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00015
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:06 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00016
+-rw-r--r--   3 tpcx-user tpcx-user   41666600 2026-11-28 06:06 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00017
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:06 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00018
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:06 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00019
+-rw-r--r--   3 tpcx-user tpcx-user   41666600 2026-11-28 06:06 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00020
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:06 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00021
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:06 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00022
+-rw-r--r--   3 tpcx-user tpcx-user   41666600 2026-11-28 06:06 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00023
+
+
+
+Starting HSSort Run 1 (output being written to ./logs/HSsort-time-run1.txt)
+
+2026-11-28 06:06:57,002 INFO HSSort: starting
+2026-11-28 06:06:59,234 INFO input.FileInputFormat: Total input files to process : 24
+2026-11-28 06:07:00,794 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at tpcxhs-cluster-m.asia-northeast3-c.c.tpcx-hs-team11.internal./10.178.0.9:8032
+2026-11-28 06:07:01,057 INFO client.AHSProxy: Connecting to Application History server at tpcxhs-cluster-m.asia-northeast3-c.c.tpcx-hs-team11.internal./10.178.0.9:10200
+2026-11-28 06:07:01,239 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/tpcx-user/.staging/job_1795838434229_0026
+2026-11-28 06:07:01,527 INFO mapreduce.JobSubmitter: number of splits:24
+2026-11-28 06:07:01,613 INFO Configuration.deprecation: mapred.reduce.tasks is deprecated. Instead, use mapreduce.job.reduces
+2026-11-28 06:07:01,618 INFO Configuration.deprecation: mapred.map.tasks is deprecated. Instead, use mapreduce.job.maps
+2026-11-28 06:07:01,965 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1795838434229_0026
+2026-11-28 06:07:01,965 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-11-28 06:07:02,330 INFO conf.Configuration: resource-types.xml not found
+2026-11-28 06:07:02,332 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-11-28 06:07:02,449 INFO impl.YarnClientImpl: Submitted application application_1795838434229_0026
+2026-11-28 06:07:02,519 INFO mapreduce.Job: The url to track the job: http://tpcxhs-cluster-m.asia-northeast3-c.c.tpcx-hs-team11.internal.:8088/proxy/application_1795838434229_0026/
+2026-11-28 06:07:02,520 INFO mapreduce.Job: Running job: job_1795838434229_0026
+2026-11-28 06:07:16,836 INFO mapreduce.Job: Job job_1795838434229_0026 running in uber mode : false
+2026-11-28 06:07:16,837 INFO mapreduce.Job:  map 0% reduce 0%
+2026-11-28 06:07:29,063 INFO mapreduce.Job:  map 4% reduce 0%
+2026-11-28 06:07:37,140 INFO mapreduce.Job:  map 13% reduce 0%
+2026-11-28 06:07:39,156 INFO mapreduce.Job:  map 38% reduce 0%
+2026-11-28 06:07:40,169 INFO mapreduce.Job:  map 42% reduce 0%
+2026-11-28 06:07:50,250 INFO mapreduce.Job:  map 46% reduce 0%
+2026-11-28 06:07:55,300 INFO mapreduce.Job:  map 54% reduce 0%
+2026-11-28 06:07:58,337 INFO mapreduce.Job:  map 58% reduce 0%
+2026-11-28 06:07:59,348 INFO mapreduce.Job:  map 75% reduce 0%
+2026-11-28 06:08:00,354 INFO mapreduce.Job:  map 83% reduce 0%
+2026-11-28 06:08:08,419 INFO mapreduce.Job:  map 88% reduce 0%
+2026-11-28 06:08:09,428 INFO mapreduce.Job:  map 92% reduce 0%
+2026-11-28 06:08:14,462 INFO mapreduce.Job:  map 100% reduce 0%
+2026-11-28 06:08:26,556 INFO mapreduce.Job:  map 100% reduce 4%
+2026-11-28 06:08:34,623 INFO mapreduce.Job:  map 100% reduce 8%
+2026-11-28 06:08:35,632 INFO mapreduce.Job:  map 100% reduce 17%
+2026-11-28 06:08:36,637 INFO mapreduce.Job:  map 100% reduce 25%
+2026-11-28 06:08:37,646 INFO mapreduce.Job:  map 100% reduce 38%
+2026-11-28 06:08:38,654 INFO mapreduce.Job:  map 100% reduce 42%
+2026-11-28 06:08:48,721 INFO mapreduce.Job:  map 100% reduce 46%
+2026-11-28 06:08:53,765 INFO mapreduce.Job:  map 100% reduce 54%
+2026-11-28 06:08:54,772 INFO mapreduce.Job:  map 100% reduce 58%
+2026-11-28 06:08:56,784 INFO mapreduce.Job:  map 100% reduce 67%
+2026-11-28 06:08:57,790 INFO mapreduce.Job:  map 100% reduce 71%
+2026-11-28 06:08:58,798 INFO mapreduce.Job:  map 100% reduce 75%
+2026-11-28 06:08:59,805 INFO mapreduce.Job:  map 100% reduce 79%
+2026-11-28 06:09:00,811 INFO mapreduce.Job:  map 100% reduce 83%
+2026-11-28 06:09:06,855 INFO mapreduce.Job:  map 100% reduce 92%
+2026-11-28 06:09:13,909 INFO mapreduce.Job:  map 100% reduce 96%
+2026-11-28 06:09:15,926 INFO mapreduce.Job:  map 100% reduce 100%
+2026-11-28 06:09:17,951 INFO mapreduce.Job: Job job_1795838434229_0026 completed successfully
+2026-11-28 06:09:18,081 INFO mapreduce.Job: Counters: 57
+	File System Counters
+		FILE: Number of bytes read=1040006216
+		FILE: Number of bytes written=2093899940
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=1000003744
+		HDFS: Number of bytes written=1000000000
+		HDFS: Number of read operations=192
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=72
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Killed map tasks=1
+		Killed reduce tasks=2
+		Launched map tasks=24
+		Launched reduce tasks=25
+		Data-local map tasks=23
+		Rack-local map tasks=1
+		Total time spent by all maps in occupied slots (ms)=1309358120
+		Total time spent by all reduces in occupied slots (ms)=1354393931
+		Total time spent by all map tasks (ms)=399560
+		Total time spent by all reduce tasks (ms)=413303
+		Total vcore-milliseconds taken by all map tasks=399560
+		Total vcore-milliseconds taken by all reduce tasks=413303
+		Total megabyte-milliseconds taken by all map tasks=1309358120
+		Total megabyte-milliseconds taken by all reduce tasks=1354393931
+	Map-Reduce Framework
+		Map input records=10000000
+		Map output records=10000000
+		Map output bytes=1020000000
+		Map output materialized bytes=1040003456
+		Input split bytes=3744
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=10000000
+		Reduce shuffle bytes=1040003456
+		Reduce input records=10000000
+		Reduce output records=10000000
+		Spilled Records=20000000
+		Shuffled Maps =576
+		Failed Shuffles=0
+		Merged Map outputs=576
+		GC time elapsed (ms)=5434
+		CPU time spent (ms)=273350
+		Physical memory (bytes) snapshot=25326006272
+		Virtual memory (bytes) snapshot=226497294336
+		Total committed heap usage (bytes)=21166555136
+		Peak Map Physical memory (bytes)=711180288
+		Peak Map Virtual memory (bytes)=4721369088
+		Peak Reduce Physical memory (bytes)=470495232
+		Peak Reduce Virtual memory (bytes)=4744097792
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=1000000000
+	File Output Format Counters 
+		Bytes Written=1000000000
+2026-11-28 06:09:18,083 INFO HSSort: done
+
+real	2m24.528s
+user	0m15.036s
+sys	0m1.015s
+
+
+======== HSsort Result SUCCESS =============
+======== Time taken by HSSort = 2m24.528s====
+
+
+
+Listing HSsort output 
+
+-rw-r--r--   3 tpcx-user tpcx-user          0 2026-11-28 06:09 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/_SUCCESS
+-rw-r--r--  10 tpcx-user tpcx-user        253 2026-11-28 06:07 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/_partition.lst
+-rw-r--r--   3 tpcx-user tpcx-user   41627400 2026-11-28 06:08 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00000
+-rw-r--r--   3 tpcx-user tpcx-user   41983200 2026-11-28 06:08 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00001
+-rw-r--r--   3 tpcx-user tpcx-user   41848600 2026-11-28 06:08 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00002
+-rw-r--r--   3 tpcx-user tpcx-user   41409000 2026-11-28 06:08 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00003
+-rw-r--r--   3 tpcx-user tpcx-user   41301000 2026-11-28 06:08 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00004
+-rw-r--r--   3 tpcx-user tpcx-user   41058000 2026-11-28 06:08 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00005
+-rw-r--r--   3 tpcx-user tpcx-user   42538500 2026-11-28 06:08 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00006
+-rw-r--r--   3 tpcx-user tpcx-user   41513200 2026-11-28 06:08 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00007
+-rw-r--r--   3 tpcx-user tpcx-user   42656800 2026-11-28 06:08 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00008
+-rw-r--r--   3 tpcx-user tpcx-user   41367500 2026-11-28 06:08 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00009
+-rw-r--r--   3 tpcx-user tpcx-user   41948200 2026-11-28 06:08 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00010
+-rw-r--r--   3 tpcx-user tpcx-user   41153900 2026-11-28 06:08 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00011
+-rw-r--r--   3 tpcx-user tpcx-user   41488400 2026-11-28 06:08 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00012
+-rw-r--r--   3 tpcx-user tpcx-user   41043500 2026-11-28 06:08 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00013
+-rw-r--r--   3 tpcx-user tpcx-user   41291000 2026-11-28 06:08 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00014
+-rw-r--r--   3 tpcx-user tpcx-user   42132700 2026-11-28 06:08 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00015
+-rw-r--r--   3 tpcx-user tpcx-user   41780600 2026-11-28 06:08 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00016
+-rw-r--r--   3 tpcx-user tpcx-user   41873700 2026-11-28 06:08 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00017
+-rw-r--r--   3 tpcx-user tpcx-user   40943600 2026-11-28 06:08 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00018
+-rw-r--r--   3 tpcx-user tpcx-user   41709100 2026-11-28 06:08 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00019
+-rw-r--r--   3 tpcx-user tpcx-user   42951700 2026-11-28 06:09 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00020
+-rw-r--r--   3 tpcx-user tpcx-user   42365800 2026-11-28 06:09 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00021
+-rw-r--r--   3 tpcx-user tpcx-user   40723600 2026-11-28 06:09 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00022
+-rw-r--r--   3 tpcx-user tpcx-user   41291000 2026-11-28 06:09 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00023
+
+
+
+Starting HSValidate 
+
+2026-11-28 06:09:29,815 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at tpcxhs-cluster-m.asia-northeast3-c.c.tpcx-hs-team11.internal./10.178.0.9:8032
+2026-11-28 06:09:30,129 INFO client.AHSProxy: Connecting to Application History server at tpcxhs-cluster-m.asia-northeast3-c.c.tpcx-hs-team11.internal./10.178.0.9:10200
+2026-11-28 06:09:30,475 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/tpcx-user/.staging/job_1795838434229_0027
+2026-11-28 06:09:31,067 INFO input.FileInputFormat: Total input files to process : 24
+2026-11-28 06:09:31,200 INFO mapreduce.JobSubmitter: number of splits:24
+2026-11-28 06:09:31,607 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1795838434229_0027
+2026-11-28 06:09:31,607 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-11-28 06:09:31,898 INFO conf.Configuration: resource-types.xml not found
+2026-11-28 06:09:31,898 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-11-28 06:09:32,009 INFO impl.YarnClientImpl: Submitted application application_1795838434229_0027
+2026-11-28 06:09:32,055 INFO mapreduce.Job: The url to track the job: http://tpcxhs-cluster-m.asia-northeast3-c.c.tpcx-hs-team11.internal.:8088/proxy/application_1795838434229_0027/
+2026-11-28 06:09:32,056 INFO mapreduce.Job: Running job: job_1795838434229_0027
+2026-11-28 06:09:45,286 INFO mapreduce.Job: Job job_1795838434229_0027 running in uber mode : false
+2026-11-28 06:09:45,288 INFO mapreduce.Job:  map 0% reduce 0%
+2026-11-28 06:09:55,440 INFO mapreduce.Job:  map 4% reduce 0%
+2026-11-28 06:10:03,508 INFO mapreduce.Job:  map 38% reduce 0%
+2026-11-28 06:10:04,516 INFO mapreduce.Job:  map 42% reduce 0%
+2026-11-28 06:10:12,577 INFO mapreduce.Job:  map 46% reduce 0%
+2026-11-28 06:10:19,634 INFO mapreduce.Job:  map 75% reduce 0%
+2026-11-28 06:10:20,645 INFO mapreduce.Job:  map 83% reduce 0%
+2026-11-28 06:10:27,693 INFO mapreduce.Job:  map 92% reduce 0%
+2026-11-28 06:10:35,755 INFO mapreduce.Job:  map 100% reduce 0%
+2026-11-28 06:10:45,826 INFO mapreduce.Job:  map 100% reduce 100%
+2026-11-28 06:10:46,847 INFO mapreduce.Job: Job job_1795838434229_0027 completed successfully
+2026-11-28 06:10:46,963 INFO mapreduce.Job: Counters: 56
+	File System Counters
+		FILE: Number of bytes read=2094
+		FILE: Number of bytes written=7207135
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=1000003768
+		HDFS: Number of bytes written=24
+		HDFS: Number of read operations=77
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=3
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Killed map tasks=1
+		Launched map tasks=25
+		Launched reduce tasks=1
+		Data-local map tasks=23
+		Rack-local map tasks=2
+		Total time spent by all maps in occupied slots (ms)=1068400310
+		Total time spent by all reduces in occupied slots (ms)=22250830
+		Total time spent by all map tasks (ms)=326030
+		Total time spent by all reduce tasks (ms)=6790
+		Total vcore-milliseconds taken by all map tasks=326030
+		Total vcore-milliseconds taken by all reduce tasks=6790
+		Total megabyte-milliseconds taken by all map tasks=1068400310
+		Total megabyte-milliseconds taken by all reduce tasks=22250830
+	Map-Reduce Framework
+		Map input records=10000000
+		Map output records=72
+		Map output bytes=1944
+		Map output materialized bytes=2232
+		Input split bytes=3768
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=49
+		Reduce shuffle bytes=2232
+		Reduce input records=72
+		Reduce output records=1
+		Spilled Records=144
+		Shuffled Maps =24
+		Failed Shuffles=0
+		Merged Map outputs=24
+		GC time elapsed (ms)=2745
+		CPU time spent (ms)=61170
+		Physical memory (bytes) snapshot=15532400640
+		Virtual memory (bytes) snapshot=117832425472
+		Total committed heap usage (bytes)=13847494656
+		Peak Map Physical memory (bytes)=676196352
+		Peak Map Virtual memory (bytes)=4721008640
+		Peak Reduce Physical memory (bytes)=366231552
+		Peak Reduce Virtual memory (bytes)=4718534656
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=1000000000
+	File Output Format Counters 
+		Bytes Written=24
+
+real	1m23.043s
+user	0m13.169s
+sys	0m0.988s
+
+
+======== HSValidate Result SUCCESS =============
+======== Time taken by HSValidate = 1m23.043s====
+
+
+
+Listing HSValidate output 
+
+-rw-r--r--   3 tpcx-user tpcx-user          0 2026-11-28 06:10 /user/tpcx-user/TPCx-HS-benchmark/HSValidate/_SUCCESS
+-rw-r--r--   3 tpcx-user tpcx-user         24 2026-11-28 06:10 /user/tpcx-user/TPCx-HS-benchmark/HSValidate/part-r-00000
+
+
+
+===============================================
+
+md5sum of core components:
+0bff3c116158a10a4dae5b5db5c3c174  ./TPCx-HS-master.sh
+492cbc51a1a60c28b43d96c79d08683d  ./TPCx-HS-master_MR2.jar
+faeff3091759aac98080be4e39f7896a  ./HSDataCheck.sh
+57f7cd68251a9aba0feb6648630ff5da  ./BigData_cluster_validate_suite.sh
+
+===============================================
+TPCx-HS Performance Metric (HSph@SF) Report 
+
+Test Run 1 details: Total Time = 329 
+                     Total Size = 10000000 
+                     Scale-Factor = .0010 
+                     Framework = MapReduce 
+
+TPCx-HS Performance Metric (HSph@SF): .0109 
+
+===============================================
+===================================
+Deleting Previous Data - Start - Sat Nov 28 06:10:53 UTC 2026
+Deleting Previous Data - End - Sat Nov 28 06:12:04 UTC 2026
+===================================
+
+
+===================================
+ Running BigData TPCx-HS Benchmark Suite (MapReduce) - Run 2 - Epoch 1795846324 
+ TPCx-HS Version 2.0.3 
+===================================
+
+Starting HSGen Run 2 (output being written to ./logs/HSgen-time-run2.txt)
+
+2026-11-28 06:12:10,419 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at tpcxhs-cluster-m.asia-northeast3-c.c.tpcx-hs-team11.internal./10.178.0.9:8032
+2026-11-28 06:12:10,691 INFO client.AHSProxy: Connecting to Application History server at tpcxhs-cluster-m.asia-northeast3-c.c.tpcx-hs-team11.internal./10.178.0.9:10200
+2026-11-28 06:12:10,928 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/tpcx-user/.staging/job_1795838434229_0028
+2026-11-28 06:12:11,417 INFO HSSort: Generating 10000000 using 24
+2026-11-28 06:12:11,497 INFO mapreduce.JobSubmitter: number of splits:24
+2026-11-28 06:12:11,577 INFO Configuration.deprecation: mapred.reduce.tasks is deprecated. Instead, use mapreduce.job.reduces
+2026-11-28 06:12:11,579 INFO Configuration.deprecation: mapred.map.tasks is deprecated. Instead, use mapreduce.job.maps
+2026-11-28 06:12:11,870 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1795838434229_0028
+2026-11-28 06:12:11,870 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-11-28 06:12:12,229 INFO conf.Configuration: resource-types.xml not found
+2026-11-28 06:12:12,230 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-11-28 06:12:12,421 INFO impl.YarnClientImpl: Submitted application application_1795838434229_0028
+2026-11-28 06:12:12,504 INFO mapreduce.Job: The url to track the job: http://tpcxhs-cluster-m.asia-northeast3-c.c.tpcx-hs-team11.internal.:8088/proxy/application_1795838434229_0028/
+2026-11-28 06:12:12,506 INFO mapreduce.Job: Running job: job_1795838434229_0028
+2026-11-28 06:12:26,721 INFO mapreduce.Job: Job job_1795838434229_0028 running in uber mode : false
+2026-11-28 06:12:26,722 INFO mapreduce.Job:  map 0% reduce 0%
+2026-11-28 06:12:37,868 INFO mapreduce.Job:  map 4% reduce 0%
+2026-11-28 06:12:44,928 INFO mapreduce.Job:  map 13% reduce 0%
+2026-11-28 06:12:45,937 INFO mapreduce.Job:  map 25% reduce 0%
+2026-11-28 06:12:46,946 INFO mapreduce.Job:  map 38% reduce 0%
+2026-11-28 06:12:47,953 INFO mapreduce.Job:  map 42% reduce 0%
+2026-11-28 06:12:57,019 INFO mapreduce.Job:  map 46% reduce 0%
+2026-11-28 06:13:00,046 INFO mapreduce.Job:  map 50% reduce 0%
+2026-11-28 06:13:02,066 INFO mapreduce.Job:  map 58% reduce 0%
+2026-11-28 06:13:03,078 INFO mapreduce.Job:  map 71% reduce 0%
+2026-11-28 06:13:04,087 INFO mapreduce.Job:  map 79% reduce 0%
+2026-11-28 06:13:06,101 INFO mapreduce.Job:  map 83% reduce 0%
+2026-11-28 06:13:12,143 INFO mapreduce.Job:  map 88% reduce 0%
+2026-11-28 06:13:13,152 INFO mapreduce.Job:  map 92% reduce 0%
+2026-11-28 06:13:20,204 INFO mapreduce.Job:  map 100% reduce 0%
+2026-11-28 06:13:21,226 INFO mapreduce.Job: Job job_1795838434229_0028 completed successfully
+2026-11-28 06:13:21,356 INFO mapreduce.Job: Counters: 35
+	File System Counters
+		FILE: Number of bytes read=0
+		FILE: Number of bytes written=6903446
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=1125
+		HDFS: Number of bytes written=1000000000
+		HDFS: Number of read operations=144
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=72
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Killed map tasks=1
+		Launched map tasks=24
+		Other local map tasks=24
+		Total time spent by all maps in occupied slots (ms)=1123542389
+		Total time spent by all reduces in occupied slots (ms)=0
+		Total time spent by all map tasks (ms)=342857
+		Total vcore-milliseconds taken by all map tasks=342857
+		Total megabyte-milliseconds taken by all map tasks=1123542389
+	Map-Reduce Framework
+		Map input records=10000000
+		Map output records=10000000
+		Input split bytes=1125
+		Spilled Records=0
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=2879
+		CPU time spent (ms)=68970
+		Physical memory (bytes) snapshot=9462923264
+		Virtual memory (bytes) snapshot=113132707840
+		Total committed heap usage (bytes)=7802454016
+		Peak Map Physical memory (bytes)=487104512
+		Peak Map Virtual memory (bytes)=4719120384
+	HSGen$Counters
+		CHECKSUM=21472776955442690
+	File Input Format Counters 
+		Bytes Read=0
+	File Output Format Counters 
+		Bytes Written=1000000000
+
+real	1m17.066s
+user	0m13.530s
+sys	0m1.069s
+
+
+======== HSgen Result SUCCESS ========
+======== Time taken by HSGen = 1m17.066s====
+
+
+
+Listing HSGen output 
+
+-rw-r--r--   3 tpcx-user tpcx-user          0 2026-11-28 06:13 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/_SUCCESS
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:12 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00000
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:12 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00001
+-rw-r--r--   3 tpcx-user tpcx-user   41666600 2026-11-28 06:12 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00002
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:12 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00003
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:12 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00004
+-rw-r--r--   3 tpcx-user tpcx-user   41666600 2026-11-28 06:12 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00005
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:12 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00006
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:12 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00007
+-rw-r--r--   3 tpcx-user tpcx-user   41666600 2026-11-28 06:12 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00008
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:12 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00009
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:12 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00010
+-rw-r--r--   3 tpcx-user tpcx-user   41666600 2026-11-28 06:12 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00011
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:13 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00012
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:13 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00013
+-rw-r--r--   3 tpcx-user tpcx-user   41666600 2026-11-28 06:13 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00014
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:13 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00015
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:13 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00016
+-rw-r--r--   3 tpcx-user tpcx-user   41666600 2026-11-28 06:13 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00017
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:12 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00018
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:13 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00019
+-rw-r--r--   3 tpcx-user tpcx-user   41666600 2026-11-28 06:13 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00020
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:13 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00021
+-rw-r--r--   3 tpcx-user tpcx-user   41666700 2026-11-28 06:13 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00022
+-rw-r--r--   3 tpcx-user tpcx-user   41666600 2026-11-28 06:13 /user/tpcx-user/TPCx-HS-benchmark/HSsort-input/part-m-00023
+
+
+
+Starting HSSort Run 2 (output being written to ./logs/HSsort-time-run2.txt)
+
+2026-11-28 06:13:30,338 INFO HSSort: starting
+2026-11-28 06:13:32,958 INFO input.FileInputFormat: Total input files to process : 24
+2026-11-28 06:13:34,547 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at tpcxhs-cluster-m.asia-northeast3-c.c.tpcx-hs-team11.internal./10.178.0.9:8032
+2026-11-28 06:13:34,786 INFO client.AHSProxy: Connecting to Application History server at tpcxhs-cluster-m.asia-northeast3-c.c.tpcx-hs-team11.internal./10.178.0.9:10200
+2026-11-28 06:13:34,985 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/tpcx-user/.staging/job_1795838434229_0029
+2026-11-28 06:13:35,282 INFO mapreduce.JobSubmitter: number of splits:24
+2026-11-28 06:13:35,369 INFO Configuration.deprecation: mapred.reduce.tasks is deprecated. Instead, use mapreduce.job.reduces
+2026-11-28 06:13:35,371 INFO Configuration.deprecation: mapred.map.tasks is deprecated. Instead, use mapreduce.job.maps
+2026-11-28 06:13:35,628 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1795838434229_0029
+2026-11-28 06:13:35,628 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-11-28 06:13:35,911 INFO conf.Configuration: resource-types.xml not found
+2026-11-28 06:13:35,911 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-11-28 06:13:36,041 INFO impl.YarnClientImpl: Submitted application application_1795838434229_0029
+2026-11-28 06:13:36,084 INFO mapreduce.Job: The url to track the job: http://tpcxhs-cluster-m.asia-northeast3-c.c.tpcx-hs-team11.internal.:8088/proxy/application_1795838434229_0029/
+2026-11-28 06:13:36,085 INFO mapreduce.Job: Running job: job_1795838434229_0029
+2026-11-28 06:13:50,332 INFO mapreduce.Job: Job job_1795838434229_0029 running in uber mode : false
+2026-11-28 06:13:50,334 INFO mapreduce.Job:  map 0% reduce 0%
+2026-11-28 06:14:02,557 INFO mapreduce.Job:  map 4% reduce 0%
+2026-11-28 06:14:10,643 INFO mapreduce.Job:  map 13% reduce 0%
+2026-11-28 06:14:11,650 INFO mapreduce.Job:  map 21% reduce 0%
+2026-11-28 06:14:12,659 INFO mapreduce.Job:  map 38% reduce 0%
+2026-11-28 06:14:13,666 INFO mapreduce.Job:  map 42% reduce 0%
+2026-11-28 06:14:25,761 INFO mapreduce.Job:  map 46% reduce 0%
+2026-11-28 06:14:27,776 INFO mapreduce.Job:  map 50% reduce 0%
+2026-11-28 06:14:28,783 INFO mapreduce.Job:  map 54% reduce 0%
+2026-11-28 06:14:30,799 INFO mapreduce.Job:  map 63% reduce 0%
+2026-11-28 06:14:31,806 INFO mapreduce.Job:  map 67% reduce 0%
+2026-11-28 06:14:32,814 INFO mapreduce.Job:  map 79% reduce 0%
+2026-11-28 06:14:36,841 INFO mapreduce.Job:  map 83% reduce 0%
+2026-11-28 06:14:40,867 INFO mapreduce.Job:  map 88% reduce 0%
+2026-11-28 06:14:41,874 INFO mapreduce.Job:  map 92% reduce 0%
+2026-11-28 06:14:58,981 INFO mapreduce.Job:  map 100% reduce 0%
+2026-11-28 06:15:11,064 INFO mapreduce.Job:  map 100% reduce 4%
+2026-11-28 06:15:20,131 INFO mapreduce.Job:  map 100% reduce 13%
+2026-11-28 06:15:21,138 INFO mapreduce.Job:  map 100% reduce 21%
+2026-11-28 06:15:23,150 INFO mapreduce.Job:  map 100% reduce 25%
+2026-11-28 06:15:24,159 INFO mapreduce.Job:  map 100% reduce 33%
+2026-11-28 06:15:25,166 INFO mapreduce.Job:  map 100% reduce 38%
+2026-11-28 06:15:30,201 INFO mapreduce.Job:  map 100% reduce 41%
+2026-11-28 06:15:32,219 INFO mapreduce.Job:  map 100% reduce 42%
+2026-11-28 06:15:35,240 INFO mapreduce.Job:  map 100% reduce 46%
+2026-11-28 06:15:39,271 INFO mapreduce.Job:  map 100% reduce 50%
+2026-11-28 06:15:41,285 INFO mapreduce.Job:  map 100% reduce 58%
+2026-11-28 06:15:43,302 INFO mapreduce.Job:  map 100% reduce 63%
+2026-11-28 06:15:46,325 INFO mapreduce.Job:  map 100% reduce 71%
+2026-11-28 06:15:47,330 INFO mapreduce.Job:  map 100% reduce 75%
+2026-11-28 06:15:54,372 INFO mapreduce.Job:  map 100% reduce 79%
+2026-11-28 06:15:55,380 INFO mapreduce.Job:  map 100% reduce 83%
+2026-11-28 06:15:57,393 INFO mapreduce.Job:  map 100% reduce 88%
+2026-11-28 06:16:01,421 INFO mapreduce.Job:  map 100% reduce 96%
+2026-11-28 06:16:07,463 INFO mapreduce.Job:  map 100% reduce 100%
+2026-11-28 06:16:08,480 INFO mapreduce.Job: Job job_1795838434229_0029 completed successfully
+2026-11-28 06:16:08,626 INFO mapreduce.Job: Counters: 57
+	File System Counters
+		FILE: Number of bytes read=1040006216
+		FILE: Number of bytes written=2093899940
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=1000003744
+		HDFS: Number of bytes written=1000000000
+		HDFS: Number of read operations=192
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=72
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Killed map tasks=2
+		Killed reduce tasks=2
+		Launched map tasks=25
+		Launched reduce tasks=24
+		Data-local map tasks=23
+		Rack-local map tasks=2
+		Total time spent by all maps in occupied slots (ms)=1391410923
+		Total time spent by all reduces in occupied slots (ms)=1508527626
+		Total time spent by all map tasks (ms)=424599
+		Total time spent by all reduce tasks (ms)=460338
+		Total vcore-milliseconds taken by all map tasks=424599
+		Total vcore-milliseconds taken by all reduce tasks=460338
+		Total megabyte-milliseconds taken by all map tasks=1391410923
+		Total megabyte-milliseconds taken by all reduce tasks=1508527626
+	Map-Reduce Framework
+		Map input records=10000000
+		Map output records=10000000
+		Map output bytes=1020000000
+		Map output materialized bytes=1040003456
+		Input split bytes=3744
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=10000000
+		Reduce shuffle bytes=1040003456
+		Reduce input records=10000000
+		Reduce output records=10000000
+		Spilled Records=20000000
+		Shuffled Maps =576
+		Failed Shuffles=0
+		Merged Map outputs=576
+		GC time elapsed (ms)=5528
+		CPU time spent (ms)=275290
+		Physical memory (bytes) snapshot=24813346816
+		Virtual memory (bytes) snapshot=226453741568
+		Total committed heap usage (bytes)=20848836608
+		Peak Map Physical memory (bytes)=673910784
+		Peak Map Virtual memory (bytes)=4736286720
+		Peak Reduce Physical memory (bytes)=472399872
+		Peak Reduce Virtual memory (bytes)=4728659968
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=1000000000
+	File Output Format Counters 
+		Bytes Written=1000000000
+2026-11-28 06:16:08,628 INFO HSSort: done
+
+real	2m41.623s
+user	0m15.451s
+sys	0m1.114s
+
+
+======== HSsort Result SUCCESS =============
+======== Time taken by HSSort = 2m41.623s====
+
+
+
+Listing HSsort output 
+
+-rw-r--r--   3 tpcx-user tpcx-user          0 2026-11-28 06:16 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/_SUCCESS
+-rw-r--r--  10 tpcx-user tpcx-user        253 2026-11-28 06:13 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/_partition.lst
+-rw-r--r--   3 tpcx-user tpcx-user   41604100 2026-11-28 06:15 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00000
+-rw-r--r--   3 tpcx-user tpcx-user   42220800 2026-11-28 06:15 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00001
+-rw-r--r--   3 tpcx-user tpcx-user   41333900 2026-11-28 06:15 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00002
+-rw-r--r--   3 tpcx-user tpcx-user   41342700 2026-11-28 06:15 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00003
+-rw-r--r--   3 tpcx-user tpcx-user   41094100 2026-11-28 06:15 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00004
+-rw-r--r--   3 tpcx-user tpcx-user   41790500 2026-11-28 06:15 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00005
+-rw-r--r--   3 tpcx-user tpcx-user   42413000 2026-11-28 06:15 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00006
+-rw-r--r--   3 tpcx-user tpcx-user   42425300 2026-11-28 06:15 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00007
+-rw-r--r--   3 tpcx-user tpcx-user   42248100 2026-11-28 06:15 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00008
+-rw-r--r--   3 tpcx-user tpcx-user   41845700 2026-11-28 06:15 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00009
+-rw-r--r--   3 tpcx-user tpcx-user   41618500 2026-11-28 06:15 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00010
+-rw-r--r--   3 tpcx-user tpcx-user   40958000 2026-11-28 06:15 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00011
+-rw-r--r--   3 tpcx-user tpcx-user   41149500 2026-11-28 06:15 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00012
+-rw-r--r--   3 tpcx-user tpcx-user   42173300 2026-11-28 06:15 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00013
+-rw-r--r--   3 tpcx-user tpcx-user   41328200 2026-11-28 06:15 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00014
+-rw-r--r--   3 tpcx-user tpcx-user   41303800 2026-11-28 06:15 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00015
+-rw-r--r--   3 tpcx-user tpcx-user   41978800 2026-11-28 06:15 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00016
+-rw-r--r--   3 tpcx-user tpcx-user   42389100 2026-11-28 06:15 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00017
+-rw-r--r--   3 tpcx-user tpcx-user   41035500 2026-11-28 06:15 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00018
+-rw-r--r--   3 tpcx-user tpcx-user   41678700 2026-11-28 06:15 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00019
+-rw-r--r--   3 tpcx-user tpcx-user   41601500 2026-11-28 06:15 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00020
+-rw-r--r--   3 tpcx-user tpcx-user   41493900 2026-11-28 06:16 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00021
+-rw-r--r--   3 tpcx-user tpcx-user   41913000 2026-11-28 06:16 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00022
+-rw-r--r--   3 tpcx-user tpcx-user   41060000 2026-11-28 06:15 /user/tpcx-user/TPCx-HS-benchmark/HSsort-output/part-r-00023
+
+
+
+Starting HSValidate 
+
+2026-11-28 06:16:20,148 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at tpcxhs-cluster-m.asia-northeast3-c.c.tpcx-hs-team11.internal./10.178.0.9:8032
+2026-11-28 06:16:20,497 INFO client.AHSProxy: Connecting to Application History server at tpcxhs-cluster-m.asia-northeast3-c.c.tpcx-hs-team11.internal./10.178.0.9:10200
+2026-11-28 06:16:20,817 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/tpcx-user/.staging/job_1795838434229_0030
+2026-11-28 06:16:21,396 INFO input.FileInputFormat: Total input files to process : 24
+2026-11-28 06:16:21,489 INFO mapreduce.JobSubmitter: number of splits:24
+2026-11-28 06:16:21,902 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1795838434229_0030
+2026-11-28 06:16:21,902 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-11-28 06:16:22,317 INFO conf.Configuration: resource-types.xml not found
+2026-11-28 06:16:22,318 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-11-28 06:16:22,413 INFO impl.YarnClientImpl: Submitted application application_1795838434229_0030
+2026-11-28 06:16:22,466 INFO mapreduce.Job: The url to track the job: http://tpcxhs-cluster-m.asia-northeast3-c.c.tpcx-hs-team11.internal.:8088/proxy/application_1795838434229_0030/
+2026-11-28 06:16:22,467 INFO mapreduce.Job: Running job: job_1795838434229_0030
+2026-11-28 06:16:36,618 INFO mapreduce.Job: Job job_1795838434229_0030 running in uber mode : false
+2026-11-28 06:16:36,619 INFO mapreduce.Job:  map 0% reduce 0%
+2026-11-28 06:16:46,751 INFO mapreduce.Job:  map 4% reduce 0%
+2026-11-28 06:16:53,819 INFO mapreduce.Job:  map 17% reduce 0%
+2026-11-28 06:16:54,837 INFO mapreduce.Job:  map 29% reduce 0%
+2026-11-28 06:16:55,847 INFO mapreduce.Job:  map 42% reduce 0%
+2026-11-28 06:17:03,916 INFO mapreduce.Job:  map 46% reduce 0%
+2026-11-28 06:17:09,959 INFO mapreduce.Job:  map 50% reduce 0%
+2026-11-28 06:17:10,971 INFO mapreduce.Job:  map 63% reduce 0%
+2026-11-28 06:17:11,987 INFO mapreduce.Job:  map 79% reduce 0%
+2026-11-28 06:17:12,995 INFO mapreduce.Job:  map 83% reduce 0%
+2026-11-28 06:17:26,094 INFO mapreduce.Job:  map 88% reduce 0%
+2026-11-28 06:17:27,101 INFO mapreduce.Job:  map 100% reduce 0%
+2026-11-28 06:17:37,176 INFO mapreduce.Job:  map 100% reduce 100%
+2026-11-28 06:17:38,197 INFO mapreduce.Job: Job job_1795838434229_0030 completed successfully
+2026-11-28 06:17:38,331 INFO mapreduce.Job: Counters: 56
+	File System Counters
+		FILE: Number of bytes read=2094
+		FILE: Number of bytes written=7207135
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=1000003768
+		HDFS: Number of bytes written=24
+		HDFS: Number of read operations=77
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=3
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Killed map tasks=1
+		Launched map tasks=25
+		Launched reduce tasks=1
+		Data-local map tasks=24
+		Rack-local map tasks=1
+		Total time spent by all maps in occupied slots (ms)=1129493421
+		Total time spent by all reduces in occupied slots (ms)=24564392
+		Total time spent by all map tasks (ms)=344673
+		Total time spent by all reduce tasks (ms)=7496
+		Total vcore-milliseconds taken by all map tasks=344673
+		Total vcore-milliseconds taken by all reduce tasks=7496
+		Total megabyte-milliseconds taken by all map tasks=1129493421
+		Total megabyte-milliseconds taken by all reduce tasks=24564392
+	Map-Reduce Framework
+		Map input records=10000000
+		Map output records=72
+		Map output bytes=1944
+		Map output materialized bytes=2232
+		Input split bytes=3768
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=49
+		Reduce shuffle bytes=2232
+		Reduce input records=72
+		Reduce output records=1
+		Spilled Records=144
+		Shuffled Maps =24
+		Failed Shuffles=0
+		Merged Map outputs=24
+		GC time elapsed (ms)=2823
+		CPU time spent (ms)=62280
+		Physical memory (bytes) snapshot=15562276864
+		Virtual memory (bytes) snapshot=117795373056
+		Total committed heap usage (bytes)=13910409216
+		Peak Map Physical memory (bytes)=666767360
+		Peak Map Virtual memory (bytes)=4715827200
+		Peak Reduce Physical memory (bytes)=401686528
+		Peak Reduce Virtual memory (bytes)=4719947776
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=1000000000
+	File Output Format Counters 
+		Bytes Written=24
+
+real	1m23.921s
+user	0m13.132s
+sys	0m0.878s
+
+
+======== HSValidate Result SUCCESS =============
+======== Time taken by HSValidate = 1m23.921s====
+
+
+
+Listing HSValidate output 
+
+-rw-r--r--   3 tpcx-user tpcx-user          0 2026-11-28 06:17 /user/tpcx-user/TPCx-HS-benchmark/HSValidate/_SUCCESS
+-rw-r--r--   3 tpcx-user tpcx-user         24 2026-11-28 06:17 /user/tpcx-user/TPCx-HS-benchmark/HSValidate/part-r-00000
+
+
+
+===============================================
+
+md5sum of core components:
+0bff3c116158a10a4dae5b5db5c3c174  ./TPCx-HS-master.sh
+492cbc51a1a60c28b43d96c79d08683d  ./TPCx-HS-master_MR2.jar
+faeff3091759aac98080be4e39f7896a  ./HSDataCheck.sh
+57f7cd68251a9aba0feb6648630ff5da  ./BigData_cluster_validate_suite.sh
+
+===============================================
+TPCx-HS Performance Metric (HSph@SF) Report 
+
+Test Run 2 details: Total Time = 340 
+                     Total Size = 10000000 
+                     Scale-Factor = .0010 
+                     Framework = MapReduce 
+
+TPCx-HS Performance Metric (HSph@SF): .0105 
+
+===============================================
