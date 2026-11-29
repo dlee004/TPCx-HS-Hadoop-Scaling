@@ -14,7 +14,9 @@ TPCx-HS measures how fast a distributed system can generate, sort and validate a
 
 ## System Design
 
-![architecture](figure/architecture.png)
+The system is a single Google Cloud Dataproc cluster in the Seoul region with one master node and three to five worker nodes. The master runs the HDFS NameNode, which records where every data block is stored, and the YARN ResourceManager, which assigns tasks to the workers; the TPCx-HS kit is launched from the master. Each worker runs an HDFS DataNode, which stores blocks on its local disk, and a YARN NodeManager, which executes map and reduce tasks.
+
+Data flows through the cluster in three steps. HSGen writes the generated records straight into HDFS as 128 MB blocks, each replicated on three workers. HSSort reads every block on a worker that holds it, shuffles the records over the network so that each reducer receives one key range, and writes the sorted ranges back to HDFS. HSValidate then reads the sorted output and checks that the order holds within and across files.
 
 | Layer | Component | Role | Runs on |
 | --- | --- | --- | --- |
