@@ -1,0 +1,19 @@
+== GEN ==
+real	2m55.243s
+user	0m15.053s
+sys	0m1.379s
+== CHECK INPUT ==
+9.3 G  27.9 G  /tera/10g/in
+ Default replication factor:	3
+ Average block replication:	3.0
+ Blocks queued for replication:	0
+ Blocks queued for replication:	0
+== SORT ==
+real	9m12.632s
+user	0m18.618s
+sys	0m1.349s
+== VALIDATE ==
+real	1m29.866s
+user	0m14.247s
+sys	0m0.962s
+checksum	2fafbaf537afd49
